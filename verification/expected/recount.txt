@@ -1,0 +1,8 @@
+Geometry and separation controls passed
+Rational bounds and reduced polynomial identity passed
+n=4..127. Star rows 7750, two-star rows 3835. Recurrence arrays agree.
+Equation (6): 1302000 comparisons. Tightest squared ratio 1.09750980076 at (127, 123, 63, 'right')
+Equation (14): 323497 comparisons. Tightest squared ratio 1.09781071314 at (127, 62, 63)
+n=128..131. Star rows 506, two-star rows 252. Additional orders beyond the finite proof.
+Equation (6): 129040 comparisons. Tightest squared ratio 1.0944424514 at (131, 127, 65, 'right')
+Equation (14): 32133 comparisons. Tightest squared ratio 1.09472436152 at (131, 64, 65)

@@ -1,0 +1,5 @@
+Equation (16): both ratio regimes, binomial constant and tail ratios passed
+Large-n threshold inequalities passed with exact rational arithmetic
+Two-star inner polytope, n=5..9: 50 strict comparisons
+n=4..127: 7750 positive rows, 651000 interior indices, 1302000 strict comparisons, 247 short identities
+Two-star dilation test, n=10..127: 3835 rows, 323497 strict comparisons

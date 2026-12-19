@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+title: "Verification programs for signed bond polytopes of complements of star forests"
+message: "Please cite the accompanying manuscript and identify the version of the verification package used."
+authors:
+  - family-names: "kter1"
+version: "1.0.0"
+repository-code: "https://github.com/kter1/signed-bonds"
+url: "https://github.com/kter1/signed-bonds/releases/tag/v1.0.0"
+keywords:
+  - "Ehrhart theory"
+  - "oriented matroids"
+  - "cographic matroids"
+  - "log-concavity"
+  - "star forests"
+preferred-citation:
+  type: unpublished
+  title: "Strict log-concavity for signed bond polytopes of complements of star forests"
+  authors:
+    - family-names: "kter1"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/kter1/signed-bonds/releases/tag/v1.0.0"
+  notes: "Preprint dated 19 December 2026 with accompanying verification programs."
