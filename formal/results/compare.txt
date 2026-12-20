@@ -1,0 +1,6 @@
+PASS through n=9
+PASS through n=32
+PASS through n=64
+PASS through n=96
+PASS through n=127
+Equal entries {'E': 8122, 'T': 666500, 'P': 331235, 'D': 323497, 'L': 68}

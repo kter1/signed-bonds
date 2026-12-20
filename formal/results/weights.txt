@@ -1,0 +1,5 @@
+PASS build and replay BondCheck.Rows
+PASS build and replay BondCheck.Small
+'BondCheck.Weights.withZero_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondCheck.Weights.outside_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS build and replay audit.Weights

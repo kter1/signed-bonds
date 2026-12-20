@@ -1,14 +1,40 @@
 # Strict log-concavity for signed bond polytopes of complements of star forests
 
-**kter1 · 19 December 2026 · Preprint · [Version 1.0.0](https://github.com/kter1/signed-bonds/releases/tag/v1.0.0)**
+**kter1 · Verification software v1.1.0 · [Preprint v1.0.0](https://github.com/kter1/signed-bonds/releases/tag/v1.0.0) dated 19 December 2026**
 
-[Manuscript](paper/signed-bonds.pdf) · [LaTeX source](paper/signed-bonds.tex) · [One-page verification guide](verification/guide.pdf) · [Citation](CITATION.cff)
+[Manuscript](paper/signed-bonds.pdf) · [LaTeX source](paper/signed-bonds.tex) · [Lean proofs](formal/README.md) · [Python guide](verification/guide.pdf) · [Citation](CITATION.cff)
 
 For every connected simple graph on at least two vertices whose complement is a star forest, the signed bond polytope has a positive and strictly log-concave Ehrhart numerator. The signed bonds are the circuits of the cographic oriented matroid. The paper proves this special case of [Escobar and McWhirter, Conjecture 3.11](https://arxiv.org/html/2501.00108v2#S3.SS4).
 
-## Reproduce the finite proof
+## What v1.1.0 adds
 
-Download and extract the [full archive](https://github.com/kter1/signed-bonds/releases/download/v1.0.0/signed-bonds-1.0.0.zip) or check out the `v1.0.0` tag. From the directory containing `verify.py`, run the following command with Python 3.10 or later.
+The [Lean 4 supplement](formal/README.md) proves the finite coefficient statements from the series definitions. The manuscript, Python programs and their reference outputs are unchanged from [v1.0.0](https://github.com/kter1/signed-bonds/tree/v1.0.0).
+
+* [Proposition 4](formal/BondCheck/Proposition4.lean) proves positivity and strict log-concavity for the corrected Eulerian polynomial for every admissible list at orders 4–127. The list may be empty or contain repetitions.
+* For Proposition 6, [the two-star theorem](formal/BondCheck/Bounds.lean) proves the coefficient implication through order 127 assuming the stated endpoint values and geometric bounds.
+* [The finite checks](formal/BondCheck/Result.lean) cover the 1,625,547 strict comparisons below and the numerical starting inequalities for the large-order arguments.
+
+**Theorem 1 remains a computer-assisted proof.** The graph and polytope constructions, the derivation of the counting formulas and geometric bounds, the identification of the inner counts with lattice points, and the analytic arguments for orders 128 and above require mathematical review.
+
+## Reproduce the Lean checks
+
+Extract `signed-bonds-1.1.0.zip` or check out the `v1.1.0` tag. From the root, use Git, Elan and Python 3.10 or later. The two manifests cover the original package and the Lean supplement separately. On Linux, `sha256sum -c SHA256SUMS` also works.
+
+```sh
+shasum -a 256 -c SHA256SUMS
+cd formal
+shasum -a 256 -c SHA256SUMS
+lake exe cache get
+python3 -B verify.py --with-weights
+```
+
+The first setup downloads the pinned Lean 4.31.0 toolchain and compiled dependencies. The driver rebuilds and replays 47 project modules, audits the axioms of 15 claims and tests two false statements. The flag includes the optional tuple-count proofs. Use `--jobs 1` on machines with 8 GB of memory.
+
+For a separate value-by-value comparison, run `python3 -I -B audit/compare.py ../verification/coefficients.py` from `formal/`. It checks the published Python program's digest before executing it. The Lean proofs do not depend on this comparison. The [standalone supplement instructions](formal/README.md) explain how to use the original v1.0.0 archive instead.
+
+## Reproduce the Python checks
+
+From the top-level directory of the full package, run the following command with Python 3.10 or later.
 
 ```sh
 python3 -B verify.py
@@ -26,7 +52,7 @@ For a file check alone use `python3 -B verify.py --integrity-only`. The manifest
 
 ## What the proof uses
 
-The paper derives the formulas and analytic estimates. The sole required calculation is [coefficients.py](verification/coefficients.py). All mathematical decisions use integers or rational numbers. The finite verification relies on the implementation and the Python interpreter. A successful run verifies the enumerated claims and does not mechanically verify the rest of the proof.
+The paper derives the formulas and analytic estimates. Its original computational proof uses [coefficients.py](verification/coefficients.py) alone. All mathematical decisions use integers or rational numbers. The Python check relies on that implementation and interpreter. The Lean proof establishes the finite statements separately by kernel reduction.
 
 | Paper | Code | Scope | Strict comparisons |
 |---|---|---|---:|

@@ -1,0 +1,341 @@
+{
+  "axioms": {
+    "extras": [
+      "Quot.sound",
+      "propext"
+    ],
+    "finite_verification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "inner_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "interval_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "large_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proposition4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "real_endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "row_valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "shift_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "small_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "small_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "tail128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "thresholds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "totals": [
+      "propext"
+    ],
+    "unique_fractional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "dependencies": {
+    "Cli": "92564e5770e4d09f2d86dfbf8ada1e9c715b384c",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "Qq": "f46324995fca5f0483b742e4eb4daec7f4ee50d2",
+    "aesop": "e3cb2f741431ce31bf73549fb52316a57368b06f",
+    "batteries": "fa08db58b30eb033edcdab331bba000827f9f785",
+    "importGraph": "5c7542ed018c78194f1e2b903eaf6a792b74c03d",
+    "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+    "plausible": "63045536fe95024e6c18fc7b48e03f506701c5bc",
+    "proofwidgets": "24b0d9dc081c5423f8eec7e866c441e5184f29d9"
+  },
+  "elapsed_seconds": 645.33,
+  "lean": "Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "lean_sha256": {
+    "BondCheck.lean": "6d2f12925eaf2563468432e7679e739145eb1abd935660ee82befc4e933e1e23",
+    "BondCheck/AllRows.lean": "f724c67581c1bc822b4a98de9750ef38e053c4e8f96f3d2a9bfc37a669163ebe",
+    "BondCheck/Batches/B001.lean": "11a7b7e9345ef49b10aeb09a0a98a29ec38ca252fd595c5c0e21167015b6251b",
+    "BondCheck/Batches/B005.lean": "cfd09fa74887c80e164a5fd50cff2659a3dc7b39346b452cfe418d65c00a42e4",
+    "BondCheck/Batches/B009.lean": "7d423358fd7d0ebd921d3b848a0699e47e6c7eddfe8d61ebc6aafeba1415baee",
+    "BondCheck/Batches/B013.lean": "12fc6bc275ef35e83a0467060ae6c15bcb5e4fc72c0c4ffe3718ee6d4ff28a8a",
+    "BondCheck/Batches/B017.lean": "28bd537e2733e238058972a64034cfbb4ffbfef1f14b84318be9e19170bf4c58",
+    "BondCheck/Batches/B021.lean": "f961cc2654b88666dfe19d4335ffc31ba0b3cff0fbfbae5086d70dd9cf736e7a",
+    "BondCheck/Batches/B025.lean": "81e2e512297ebbf9ed97bc81643dff0721d60629aa9f14332e18d2df507883d1",
+    "BondCheck/Batches/B029.lean": "245773a3903153f99adb566c10d2bfbe93caa4b50ab4877bae1e53a4affe5712",
+    "BondCheck/Batches/B033.lean": "c6b6d22d16ab8be17306da1a30db48f5cc15dd59e77a18cd3943cdeb06f313b8",
+    "BondCheck/Batches/B037.lean": "eba1f7d5805eeb913bad4d9eb2c28a9214d730e352683ac5a12c3f0fb6897abf",
+    "BondCheck/Batches/B041.lean": "fa1e70573803096c4e1cf8e1616699031c55a3aec2beda52130563eb60ac2d13",
+    "BondCheck/Batches/B045.lean": "f02f9d7ba783b507f90956faec6e2c86f67fb077c7c626bf54e2fa7384ea2e28",
+    "BondCheck/Batches/B049.lean": "411c8843342b49c201c544956e22dcda596569040533e4d4507ccdeaacfa3fc6",
+    "BondCheck/Batches/B053.lean": "86a205fa312032e44d2ca41337f165a0557692624d67bd7fb9818afe069de44f",
+    "BondCheck/Batches/B057.lean": "7be6c09114d4d3371f6d7311f4b11f7ba252879f3d42a556e19c87605f584867",
+    "BondCheck/Batches/B061.lean": "b642ce82d4f3307079a08568607d452dea0828f8da593ec78c2cebdcb3811833",
+    "BondCheck/Batches/B065.lean": "cabd11160f261782421c52f698e843c20001a55dd4c5062fb0639f2bd96b42bc",
+    "BondCheck/Batches/B069.lean": "1ca1d4f0cb12e27952267cf6d3393a7fbd70bd1c212ae5fcf209bfe812cb066d",
+    "BondCheck/Batches/B073.lean": "1752a8d1636fbbe0049b18094751d9232e5a4c5c7da80305128522ea61fab2bb",
+    "BondCheck/Batches/B077.lean": "3f7340548f7bb675ac871f7b40b64ac1ac4fb3abd59546e54ce524c7bfed9c77",
+    "BondCheck/Batches/B081.lean": "599cd2b2d04907a18a0afe0ee4ed1e9252bd84763524ec1a7421052e225197a9",
+    "BondCheck/Batches/B085.lean": "81e3b8e726e46ad1c132550a222e7183ec43065025d55a821f659d825b68b9e8",
+    "BondCheck/Batches/B089.lean": "d18b7fb0fe0ae5204b74462dbf2fb06331474a8282cc0084df365025c5daf3c6",
+    "BondCheck/Batches/B093.lean": "36368198ec3d12849b78cb400c35a32d3c67add2fc1eae76be5b1b25b84ec431",
+    "BondCheck/Batches/B097.lean": "a01440ae7948a39383ba2afef01c6d748cfdc4a41ffc5b7c4e7a0cbbb80c4b8e",
+    "BondCheck/Batches/B101.lean": "8a4bbac6f954336585f34e58ed33877fe718eb28cc7f9e893f7df5dc2b18a3e6",
+    "BondCheck/Batches/B105.lean": "4143a658f5622e65714b2e899fb5d5e5a771317eece4571816137389d93ab1bd",
+    "BondCheck/Batches/B109.lean": "92bc97da19835b2599ef5e496d83075eb662ec8bb94eea715ae4ef640b2ff8df",
+    "BondCheck/Batches/B113.lean": "dcbfe3fffb510696985184e16483a928d8db689bc441050669ddb8ca68ba9a7b",
+    "BondCheck/Batches/B117.lean": "a0d4e16ab13cc44ba9f58a9b1ca0b92aecb33899ccab3719bf11bd9278484dad",
+    "BondCheck/Batches/B121.lean": "0c8265fdf31e5747f7bd7787adb20fd8ffb28a43cdfc024243635b2d842cad64",
+    "BondCheck/Bounds.lean": "0c32df1ea502775ff749ce10d13149e1be2b3341246712b7c050c565b4dc78a9",
+    "BondCheck/Constants.lean": "5227cfb2e6c336baa35e25b6d4ab9f469efa53f8d2f2edd56a8235c3cf8e96b9",
+    "BondCheck/Correction.lean": "a60dbe84e626565d9d65a2c10fc805beba4cee367c53b46cffd792518595cc50",
+    "BondCheck/Coverage.lean": "33366ddd6bde038f5b16b9174ac6295278b5a223b79bc32ff9064b61a94589df",
+    "BondCheck/Extras.lean": "1d0aeaa7682d66332e345c6da8b658ff081167f07cd22848cc26c7d33b9137a5",
+    "BondCheck/Inner.lean": "23b36f997d8a99b6adc7e46ea797fa285e48cfe7061c9a5801aa03b615d138c2",
+    "BondCheck/Mixing.lean": "1196cdd986514cd4a96290bf81eb29bb754904d4b282ac7c1fc0bce20de2a844",
+    "BondCheck/Proposition4.lean": "0005502a5b295d4c2650a3cf4f0a124d63b71b20692cec229ca9f7c619418dc1",
+    "BondCheck/Result.lean": "8dd352eca5a81e33df634fad51b705b09ffd2cd0ebe53772aeb930546e971a7b",
+    "BondCheck/Rows.lean": "899c1d442ad8698df43005b8f2213b00a6c24ccfa9463f41f8ca42f304de41f9",
+    "BondCheck/Series.lean": "34e9d66fcecf1aff65136a93707aaf793306642bb4ec6c8e967314da5335bf3b",
+    "BondCheck/Shift.lean": "b7978411d4b4d2062ffcdd110ce10ac13c0c2839a5028915c694e2f4aefafd91",
+    "BondCheck/Small.lean": "f74a9f01067df9c0d0f785c8169d9694b54e5deb575cc5579cc67b6e55f42065",
+    "BondCheck/Sound.lean": "a50ae6d15657ee1362ef6abdeac4553b7ae1b97d7a20a67c14e87aab59543e76"
+  },
+  "modules": {
+    "BondCheck": {
+      "build": 1.06,
+      "replay": 1.1
+    },
+    "BondCheck.AllRows": {
+      "build": 0.28,
+      "replay": 0.59
+    },
+    "BondCheck.Batches.B001": {
+      "build": 37.7,
+      "replay": 38.25
+    },
+    "BondCheck.Batches.B005": {
+      "build": 39.04,
+      "replay": 38.44
+    },
+    "BondCheck.Batches.B009": {
+      "build": 40.1,
+      "replay": 39.83
+    },
+    "BondCheck.Batches.B013": {
+      "build": 42.13,
+      "replay": 40.68
+    },
+    "BondCheck.Batches.B017": {
+      "build": 38.23,
+      "replay": 39.35
+    },
+    "BondCheck.Batches.B021": {
+      "build": 40.17,
+      "replay": 40.0
+    },
+    "BondCheck.Batches.B025": {
+      "build": 41.65,
+      "replay": 42.23
+    },
+    "BondCheck.Batches.B029": {
+      "build": 43.12,
+      "replay": 44.36
+    },
+    "BondCheck.Batches.B033": {
+      "build": 43.52,
+      "replay": 41.26
+    },
+    "BondCheck.Batches.B037": {
+      "build": 43.09,
+      "replay": 39.95
+    },
+    "BondCheck.Batches.B041": {
+      "build": 45.64,
+      "replay": 42.6
+    },
+    "BondCheck.Batches.B045": {
+      "build": 47.84,
+      "replay": 44.97
+    },
+    "BondCheck.Batches.B049": {
+      "build": 54.59,
+      "replay": 50.13
+    },
+    "BondCheck.Batches.B053": {
+      "build": 53.3,
+      "replay": 47.53
+    },
+    "BondCheck.Batches.B057": {
+      "build": 56.3,
+      "replay": 50.03
+    },
+    "BondCheck.Batches.B061": {
+      "build": 57.51,
+      "replay": 53.05
+    },
+    "BondCheck.Batches.B065": {
+      "build": 50.46,
+      "replay": 47.48
+    },
+    "BondCheck.Batches.B069": {
+      "build": 47.5,
+      "replay": 45.57
+    },
+    "BondCheck.Batches.B073": {
+      "build": 42.77,
+      "replay": 39.7
+    },
+    "BondCheck.Batches.B077": {
+      "build": 40.54,
+      "replay": 36.24
+    },
+    "BondCheck.Batches.B081": {
+      "build": 33.06,
+      "replay": 32.86
+    },
+    "BondCheck.Batches.B085": {
+      "build": 31.17,
+      "replay": 30.72
+    },
+    "BondCheck.Batches.B089": {
+      "build": 26.29,
+      "replay": 27.22
+    },
+    "BondCheck.Batches.B093": {
+      "build": 24.54,
+      "replay": 24.18
+    },
+    "BondCheck.Batches.B097": {
+      "build": 21.4,
+      "replay": 21.57
+    },
+    "BondCheck.Batches.B101": {
+      "build": 18.96,
+      "replay": 19.3
+    },
+    "BondCheck.Batches.B105": {
+      "build": 15.41,
+      "replay": 15.97
+    },
+    "BondCheck.Batches.B109": {
+      "build": 11.88,
+      "replay": 12.99
+    },
+    "BondCheck.Batches.B113": {
+      "build": 9.14,
+      "replay": 9.21
+    },
+    "BondCheck.Batches.B117": {
+      "build": 6.12,
+      "replay": 6.09
+    },
+    "BondCheck.Batches.B121": {
+      "build": 3.27,
+      "replay": 3.6
+    },
+    "BondCheck.Bounds": {
+      "build": 1.79,
+      "replay": 1.37
+    },
+    "BondCheck.Constants": {
+      "build": 7.35,
+      "replay": 1.97
+    },
+    "BondCheck.Correction": {
+      "build": 1.5,
+      "replay": 1.19
+    },
+    "BondCheck.Coverage": {
+      "build": 0.43,
+      "replay": 0.75
+    },
+    "BondCheck.Extras": {
+      "build": 14.23,
+      "replay": 14.68
+    },
+    "BondCheck.Inner": {
+      "build": 16.45,
+      "replay": 15.44
+    },
+    "BondCheck.Mixing": {
+      "build": 7.69,
+      "replay": 1.62
+    },
+    "BondCheck.Proposition4": {
+      "build": 1.21,
+      "replay": 1.17
+    },
+    "BondCheck.Result": {
+      "build": 1.3,
+      "replay": 1.18
+    },
+    "BondCheck.Rows": {
+      "build": 2.08,
+      "replay": 1.73
+    },
+    "BondCheck.Series": {
+      "build": 7.54,
+      "replay": 1.8
+    },
+    "BondCheck.Shift": {
+      "build": 1.81,
+      "replay": 1.3
+    },
+    "BondCheck.Small": {
+      "build": 0.43,
+      "replay": 0.72
+    },
+    "BondCheck.Sound": {
+      "build": 8.39,
+      "replay": 1.93
+    }
+  },
+  "negative_controls": 2,
+  "replay": true,
+  "status": "pass",
+  "weights": {
+    "log": [
+      "PASS build and replay BondCheck.Rows",
+      "PASS build and replay BondCheck.Small",
+      "'BondCheck.Weights.withZero_correct' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'BondCheck.Weights.outside_counts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "PASS build and replay audit.Weights"
+    ],
+    "replay": true,
+    "sha256": "71e8a55dc6b04afc6fccc26bab58b7fa031e2b2759e033a01daf373c31c7bb11"
+  }
+}
