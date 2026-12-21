@@ -13,6 +13,7 @@ CHECKS = ROOT / "verification"
 JOBS = ("coefficients", "audit/recount", "audit/inner_polar", "check_hulls")
 CONTENTS = {
     "README.md", "CITATION.cff", "verify.py",
+    "LICENSE.md", "LICENSES/MIT.txt", "LICENSES/CC-BY-4.0.txt",
     "paper/signed-bonds.tex", "paper/signed-bonds.pdf",
     "verification/guide.pdf", "verification/guide.py",
     *("verification/" + job + ".py" for job in JOBS),

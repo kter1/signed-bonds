@@ -96,4 +96,6 @@ The [tuple proofs](results/weights.txt) passed their separate replay and axiom c
 
 The preprint and Python calculation are preserved in [the tagged source](https://github.com/kter1/signed-bonds/tree/v1.0.0). OpenAI's ChatGPT and Codex assisted with the formalization, comparison code, proof checking and documentation. The preprint describes the earlier research assistance. A reader should check the statement and hypotheses against the paper even after successful kernel replay.
 
-The version in this archive's name identifies the manuscript it accompanies. This supplement was prepared separately after the preprint release. Please cite the [preprint](CITATION.cff) and identify the supplement by its ZIP digest. No separate reuse license has been granted.
+The version in the standalone archive's name identifies the manuscript it accompanies. This supplement was prepared separately after the preprint release. Please cite the [preprint](CITATION.cff) and identify the supplement by its ZIP digest when using that archive.
+
+The Lean proofs and Python programs are licensed under MIT. The documentation and results are licensed under CC BY 4.0. See [Licenses](../LICENSE.md) for details.
