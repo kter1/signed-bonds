@@ -2,13 +2,13 @@
 
 **kter1 · Verification software v1.1.0 · [Preprint v1.0.0](https://github.com/kter1/signed-bonds/releases/tag/v1.0.0) dated 19 December 2026**
 
-[Manuscript](paper/signed-bonds.pdf) · [LaTeX source](paper/signed-bonds.tex) · [Lean proofs](formal/README.md) · [Python guide](verification/guide.pdf) · [Citation](CITATION.cff)
+[Manuscript](paper/signed-bonds.pdf) · [LaTeX source](paper/signed-bonds.tex) · [Lean proofs](formal/README.md) · [Python guide](verification/guide.pdf) · [Citation](CITATION.cff) · [Licenses](LICENSE.md)
 
 For every connected simple graph on at least two vertices whose complement is a star forest, the signed bond polytope has a positive and strictly log-concave Ehrhart numerator. The signed bonds are the circuits of the cographic oriented matroid. The paper proves this special case of [Escobar and McWhirter, Conjecture 3.11](https://arxiv.org/html/2501.00108v2#S3.SS4).
 
 ## What v1.1.0 adds
 
-The [Lean 4 supplement](formal/README.md) proves the finite coefficient statements from the series definitions. The manuscript, Python programs and their reference outputs are unchanged from [v1.0.0](https://github.com/kter1/signed-bonds/tree/v1.0.0).
+The [Lean 4 supplement](formal/README.md) proves the finite coefficient statements from the series definitions. The manuscript, Python calculations and their reference outputs are unchanged from [v1.0.0](https://github.com/kter1/signed-bonds/tree/v1.0.0).
 
 * [Proposition 4](formal/BondCheck/Proposition4.lean) proves positivity and strict log-concavity for the corrected Eulerian polynomial for every admissible list at orders 4–127. The list may be empty or contain repetitions.
 * For Proposition 6, [the two-star theorem](formal/BondCheck/Bounds.lean) proves the coefficient implication through order 127 assuming the stated endpoint values and geometric bounds.
@@ -110,6 +110,8 @@ python3 -B verification/guide.py
 
 ## Attribution and status
 
-This preprint has not undergone peer review. Its main theorem covers the star-forest case of the conjecture. The manuscript describes the use of AI in developing the arguments, implementing the checks and preparing the text. No separate reuse license has been granted for the manuscript or programs.
+The Python programs and Lean proofs are licensed under [MIT](LICENSES/MIT.txt). The preprint, documentation and verification results are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). See [Licenses](LICENSE.md) for file coverage and suggested attribution.
+
+This preprint has not undergone peer review. Its main theorem covers the star-forest case of the conjecture. The manuscript describes the use of AI in developing the arguments, implementing the checks and preparing the text.
 
 The source cites the earlier complete-graph result, the independent-groups theorem for forbidden vertices, and [Q3678, sections A1–A4](https://github.com/10m-u/open-problems-catalog/blob/ca8d4d44ba3db527f19f28928c240168f545ecfe/solutions/b3-all-targets-2026-10-13/oriented-matroids/Q3678-ATTEMPTS.md) for the triangular-face obstruction in another family, the use of anchored potentials, the five-vertex examples and the opposite pair of vertices lost upon deleting one edge.

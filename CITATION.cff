@@ -5,6 +5,7 @@ message: "Please cite the accompanying manuscript and identify the version of th
 authors:
   - family-names: "kter1"
 version: "1.1.0"
+license: MIT
 repository-code: "https://github.com/kter1/signed-bonds"
 url: "https://github.com/kter1/signed-bonds"
 keywords:
@@ -21,5 +22,6 @@ preferred-citation:
     - family-names: "kter1"
   year: 2026
   version: "1.0.0"
+  license: CC-BY-4.0
   url: "https://github.com/kter1/signed-bonds/releases/tag/v1.0.0"
   notes: "Preprint dated 19 December 2026 with accompanying verification programs."

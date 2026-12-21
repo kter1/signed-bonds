@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 type: software
+license: MIT
 title: "Lean supplement to Strict log-concavity for signed bond polytopes of complements of star forests"
 message: "Cite the v1.0.0 preprint below and identify this separate Lean supplement by its ZIP digest."
 authors:
@@ -18,5 +19,6 @@ preferred-citation:
     - family-names: "kter1"
   year: 2026
   version: "1.0.0"
+  license: CC-BY-4.0
   url: "https://github.com/kter1/signed-bonds/releases/tag/v1.0.0"
   notes: "Preprint dated 19 December 2026 with accompanying verification programs."
